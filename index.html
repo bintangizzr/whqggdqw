@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Digital - [Nama Anda]</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Portofolio</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda" class="nav-link">Beranda</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang Saya</a></li>
+                <li><a href="#keahlian" class="nav-link">Keahlian</a></li>
+                <li><a href="#kompetensi" class="nav-link">Kompetensi</a></li>
+                <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Beranda -->
+    <section id="beranda" class="section hero-section">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <div class="hero-badge">👋 Halo, Saya</div>
+                <h1 class="hero-title">Selamat Datang di Portofolio Saya</h1>
+                <p class="hero-subtitle">Profesional dalam Teknologi Jaringan dan Sistem</p>
+                <p class="hero-description">Menghadirkan solusi terbaik untuk infrastruktur IT dan jaringan Anda</p>
+                <div class="hero-buttons">
+                    <a href="#tentang" class="btn-primary">Kenali Saya</a>
+                    <a href="#kompetensi" class="btn-secondary">Lihat Karya</a>
+                </div>
+                <div class="hero-scroll">
+                    <span>Scroll untuk melihat lebih lanjut</span>
+                    <div class="scroll-arrow">↓</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Section Tentang Saya -->
+    <section id="tentang" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Tentang Saya</h2>
+            <div class="about-content fade-in">
+                <div class="about-left">
+                    <div class="about-image">
+                        <img src="/assets/img/IMG-20251215-WA0067.jpg" alt="" width="100%">
+                    </div>
+                </div>
+                <div class="about-right">
+                    <h3 class="about-name">Nama Lengkap Anda</h3>
+                    <p class="about-profession">Network Engineer & IT Specialist</p>
+                    <p class="about-description">Saya adalah seorang profesional di bidang teknologi jaringan dengan pengalaman dalam Mikrotik, Fiber Optik, Elektronika, dan manajemen server. Berdedikasi untuk memberikan solusi terbaik dalam setiap proyek yang dikerjakan.</p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span class="contact-text">email@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span class="contact-text">+62 812-3456-7890</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Jakarta, Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Keahlian -->
+    <section id="keahlian" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title fade-in">Keahlian</h2>
+            <div class="skills-container">
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <span class="skill-name">Mikrotik Configuration</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <span class="skill-name">Fiber Optik Installation</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <span class="skill-name">Elektronika & Hardware</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item fade-in">
+                    <div class="skill-header">
+                        <span class="skill-name">Server Management</span>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="88"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Kompetensi -->
+    <section id="kompetensi" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Kompetensi</h2>
+            <div class="competency-tabs fade-in">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="mikrotik">Mikrotik</button>
+                    <button class="tab-btn" data-tab="fiber">Fiber Optik</button>
+                    <button class="tab-btn" data-tab="elektronika">Elektronika</button>
+                    <button class="tab-btn" data-tab="server">Server</button>
+                </div>
+
+                <div class="tab-content active" id="mikrotik">
+                    <div class="competency-grid">
+                        <div class="competency-card" data-info="Konfigurasi Router Mikrotik untuk jaringan enterprise dengan fitur firewall dan bandwidth management">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Router Configuration</p>
+                        </div>
+                        <div class="competency-card" data-info="Setup dan konfigurasi Wireless Network menggunakan Mikrotik dengan standar keamanan WPA2/WPA3">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Wireless Network</p>
+                        </div>
+                        <div class="competency-card" data-info="Implementasi VPN untuk koneksi remote yang aman menggunakan protokol IPsec dan PPTP">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">VPN Configuration</p>
+                        </div>
+                        <div class="competency-card" data-info="Monitoring dan troubleshooting jaringan Mikrotik untuk memastikan performa optimal">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Network Monitoring</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="fiber">
+                    <div class="competency-grid">
+                        <div class="competency-card" data-info="Instalasi dan splicing fiber optik single mode dan multi mode dengan standar internasional">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Fiber Splicing</p>
+                        </div>
+                        <div class="competency-card" data-info="Testing dan measurement fiber optik menggunakan OTDR untuk memastikan kualitas koneksi">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Cable Testing</p>
+                        </div>
+                        <div class="competency-card" data-info="Pemasangan dan konfigurasi ODP (Optical Distribution Point) untuk jaringan FTTH">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">ODP Installation</p>
+                        </div>
+                        <div class="competency-card" data-info="Maintenance dan troubleshooting jaringan fiber optik untuk meminimalkan downtime">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">FO Maintenance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="elektronika">
+                    <div class="competency-grid">
+                        <div class="competency-card" data-info="Desain dan pembuatan PCB untuk berbagai aplikasi elektronika menggunakan software Eagle dan KiCad">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">PCB Design</p>
+                        </div>
+                        <div class="competency-card" data-info="Pemrograman microcontroller Arduino dan ESP32 untuk proyek IoT dan automation">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Microcontroller</p>
+                        </div>
+                        <div class="competency-card" data-info="Troubleshooting dan repair perangkat elektronik dengan menggunakan oscilloscope dan multimeter">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Device Repair</p>
+                        </div>
+                        <div class="competency-card" data-info="Pembuatan sistem automation dan kontrol menggunakan relay, sensor, dan actuator">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Automation System</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="server">
+                    <div class="competency-grid">
+                        <div class="competency-card" data-info="Setup dan konfigurasi Linux server dengan distribusi Ubuntu, CentOS, dan Debian">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Linux Server</p>
+                        </div>
+                        <div class="competency-card" data-info="Implementasi dan management web server menggunakan Apache, Nginx, dan configuration SSL">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Web Server</p>
+                        </div>
+                        <div class="competency-card" data-info="Database management MySQL dan PostgreSQL termasuk backup, restore, dan optimization">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Database Management</p>
+                        </div>
+                        <div class="competency-card" data-info="Virtualization menggunakan VMware dan Docker untuk deployment aplikasi yang efisien">
+                            <div class="competency-image">
+                                <img src="/assets/img/19eaee326cd8179e89e84b5c971bc25c.jpg" alt="" width="100%">
+                            </div>
+                            <p class="competency-caption">Virtualization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Sertifikat -->
+    <section id="sertifikat" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title fade-in">Sertifikat</h2>
+            <div class="certificate-grid">
+                <div class="certificate-item fade-in" onclick="openCertificateModal('cert1')">
+                    <div class="certificate-image">
+                        <img src="/assets/img/ui.jpg" alt="" width="100%">
+                    </div>
+                    <p class="certificate-description">Mikrotik Certified Network Associate - Sertifikasi resmi untuk konfigurasi dan management router Mikrotik</p>
+                </div>
+
+                <div class="certificate-item fade-in" onclick="openCertificateModal('cert2')">
+                    <div class="certificate-image">
+                        <img src="/assets/img/ui.jpg" alt="" width="100%">
+                    </div>
+                    <p class="certificate-description">Sertifikat Ahli Fiber Optik - Kompetensi dalam instalasi dan maintenance jaringan fiber optik</p>
+                </div>
+
+                <div class="certificate-item fade-in" onclick="openCertificateModal('cert3')">
+                    <div class="certificate-image">
+                        <img src="/assets/img/ui.jpg" alt="" width="100%">
+                    </div>
+                    <p class="certificate-description">Linux System Administration - Certified dalam management dan konfigurasi Linux server</p>
+                </div>
+
+                <div class="certificate-item fade-in" onclick="openCertificateModal('cert4')">
+                    <div class="certificate-image">
+                        <img src="/assets/img/ui.jpg" alt="" width="100%">
+                    </div>
+                    <p class="certificate-description">Network Security Specialist - Keahlian dalam securing network infrastructure dan cyber security</p>
+                </div>
+
+                <div class="certificate-item fade-in" onclick="openCertificateModal('cert5')">
+                    <div class="certificate-image">
+                        <img src="/assets/img/ui.jpg" alt="" width="100%">
+                    </div>
+                    <p class="certificate-description">Internet of Things Developer - Pengembangan aplikasi IoT menggunakan microcontroller dan cloud</p>
+                </div>
+
+                <div class="certificate-item fade-in" onclick="openCertificateModal('cert6')">
+                    <div class="certificate-image">
+                        <img src="/assets/img/ui.jpg" alt="" width="100%">
+                    </div>
+                    <p class="certificate-description">Cloud Infrastructure Specialist - Certified dalam deployment dan management cloud infrastructure</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>&copy; 2024 Nama Lengkap Anda. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="https://github.com/yourusername" target="_blank" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/yourusername" target="_blank" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal untuk Detail Kompetensi -->
+    <div class="modal" id="competencyModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeCompetencyModal()">&times;</span>
+            <div class="modal-body">
+                <h3 class="modal-title">Detail Kompetensi</h3>
+                <p class="modal-description" id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal untuk Sertifikat -->
+    <div class="modal" id="certificateModal">
+        <span class="modal-close" onclick="closeCertificateModal()">&times;</span>
+        <div class="modal-content">
+            <img class="modal-image" id="certificateImage" src="" alt="Certificate">
+            <div class="modal-body">
+                <h3 class="modal-title" id="certificateTitle"></h3>
+                <p class="modal-description" id="certificateDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
